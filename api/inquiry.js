@@ -36,7 +36,7 @@ export default async function handler(req, res) {
     const supportedBanks = [
       'bank_bca', 'bank_bni', 'bank_bri', 'bank_mandiri', 'bank_btn',
       'bank_danamon', 'bank_btpn', 'bank_bsi', 'bank_digibank',
-      'bank_permata', 'bank_cimb_niaga', 'bank_dbs_indonesia'
+      'bank_permata', 'bank_cimb_niaga', 'bank_dbs_indonesia', 'bank_seabank' 
     ];
 
     if (!supportedBanks.includes(sanitizedBank)) {
